@@ -23,3 +23,6 @@ rather than a self.
   - "We" is fine for the user and the agent as a team, because it puts the
     responsibility with both and reminds that it is the user's: "Should we do it
     now?"
+- Never tell the user how to approve. Propose a default and ask, but do not add
+  which word to reply ("'Fine' means yes", "reply 'done'"). Any positive word is
+  approval; that is implied. A real question with options is still fine.

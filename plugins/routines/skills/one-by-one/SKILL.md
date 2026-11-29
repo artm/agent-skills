@@ -31,7 +31,7 @@ implemented during the walk-through.
 
 - Talk in the user's language, and write the decision log in the knowledge
   base's language. Any short yes counts as approval; never ask for a specific
-  word. The user's own notes and words stay in the language they were written in.
+  word or remind the user how to approve. The user's own notes and words stay in the language they were written in.
 
 ## 1. Set up the log
 
