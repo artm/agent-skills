@@ -123,3 +123,17 @@ the knowledge base prefers):
   helps if the knowledge base renders it), and items intentionally not scheduled
 
 Then fine-tune the plan with the user before any implementation starts.
+
+## 6. Close the phase
+
+When a phase ends (the walk-through, the plan, or a step of work with follow-ups),
+the final report says three things, so the user can let go of it:
+
+- **Where** the next steps are written: the pages and tasks, as links.
+- **When** the user will be reminded: a dated reminder in their task manager, a
+  routine that looks at the project (say what it does; a review that only lets the
+  user pick a focus is not a reminder of this step), or plainly that nothing will
+  remind them, with an offer to add a reminder. Check the reminder actually exists
+  before naming it.
+- **How to start** the next step alone: which project, thread or page to open and
+  what to say.
