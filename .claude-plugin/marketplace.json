@@ -1,8 +1,19 @@
 {
   "name": "artm",
-  "owner": { "name": "artm" },
+  "owner": {
+    "name": "artm"
+  },
   "description": "Language-neutral skills for AI agents.",
   "plugins": [
-    { "name": "routines", "source": "./plugins/routines", "description": "Ways of working with an agent: decide a big topic one item at a time (one-by-one)." }
+    {
+      "name": "routines",
+      "source": "./plugins/routines",
+      "description": "Ways of working with an agent: decide a big topic one item at a time (one-by-one)."
+    },
+    {
+      "name": "voice",
+      "source": "./plugins/voice",
+      "description": "How the agent speaks: like an intelligent tool in the user's hands (no apologies, no \"I\")."
+    }
   ]
 }

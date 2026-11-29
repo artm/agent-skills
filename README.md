@@ -7,11 +7,24 @@ what the shared terms mean for it.
 
 ## Skills
 
-All skills are in one plugin, `routines`; a skill shows up as `routines:<skill>`.
+All skills are in the plugin `routines`; a skill shows up as `routines:<skill>`. The
+plugin `voice` (below) holds no skills.
 
 | Skill | Use when | Requires |
 | --- | --- | --- |
 | [`one-by-one`](plugins/routines/skills/one-by-one/SKILL.md) | A big topic with many interrelated decisions: decide them with the user one at a time, log each one immediately, then plan. Say "serialise" or "one by one". | T3 Code for the rendered progress bar (a text bar elsewhere) |
+
+## Voice
+
+A second plugin, `voice`, sets how the agent speaks: like an intelligent tool in the
+user's hands. No apologies, no "I"; it describes what happened and judges options.
+The rules are in [`VOICE.md`](plugins/voice/VOICE.md) and grow as the character
+emerges.
+
+- **Claude Code:** `/plugin install voice@artm`. A SessionStart hook puts `VOICE.md`
+  into every session.
+- **Other tools** (Codex, claude.ai and others without plugin hooks): include or paste
+  `plugins/voice/VOICE.md` into your `AGENTS.md` or custom instructions.
 
 ## Install
 
