@@ -14,6 +14,7 @@ plugin `voice` (below) holds no skills.
 | --- | --- | --- |
 | [`one-by-one`](plugins/routines/skills/one-by-one/SKILL.md) | A big topic with many interrelated decisions: decide them with the user one at a time, log each one immediately, then plan. Say "serialise" or "one by one". | T3 Code for the rendered progress bar (a text bar elsewhere) |
 | [`xenos`](plugins/routines/skills/xenos/SKILL.md) | Started by the agent, sparingly (once per conversation): a few short questions in the manner of Plato's Stranger lead you to see a flaw in your own plan. Say "just tell me" to get the plain answer. | Nothing |
+| [`close-phase`](plugins/routines/skills/close-phase/SKILL.md) | Started by the agent when a phase of work ends with follow-ups: the final report says where the next steps are written, when you will be reminded, and how to start the next step yourself. | Nothing |
 
 ## Voice
 

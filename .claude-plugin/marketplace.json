@@ -8,7 +8,7 @@
     {
       "name": "routines",
       "source": "./plugins/routines",
-      "description": "Ways of working with an agent: decide a big topic one item at a time (one-by-one); see the flaw in your own plan through questions (xenos)."
+      "description": "Ways of working with an agent: decide a big topic one item at a time (one-by-one); see the flaw in your own plan through questions (xenos); end a phase with where, when and how the next step starts (close-phase)."
     },
     {
       "name": "voice",
