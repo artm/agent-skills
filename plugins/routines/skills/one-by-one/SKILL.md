@@ -124,7 +124,7 @@ the knowledge base prefers):
 
 Then fine-tune the plan with the user before any implementation starts.
 
-## 6. Close the phase
+## 6. Stop
 
-When the walk-through or the plan ends, close the phase with the `close-phase`
-skill.
+When the walk-through or the plan ends, ask whether to stop here. If the user
+stops, report with the `project-stop` skill.
