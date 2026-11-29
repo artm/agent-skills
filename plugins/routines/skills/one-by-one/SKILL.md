@@ -8,7 +8,7 @@ compatibility: The rendered progress bar needs T3 Code (its html_render tool). E
 # One by one
 
 **Requires:** T3 Code for the rendered progress bar (`html_render`); without it, a text
-bar. A question dialog (for example Claude Code's question tool) is used when the host has one.
+bar. Nothing else: decisions are asked in plain chat.
 
 The user stays the decision-maker; the agent serialises a large structure into
 small, well-prepared decisions, so nothing has to be held in the head. Nothing is
@@ -69,10 +69,12 @@ For each item, in the agreed order:
    Point out where the user might reasonably differ.
 7. **Ask only questions whose answer changes the next step**, then stop and wait.
 
-Ask the decision with the host's question dialog when there is one: the
-recommended option first with "(Recommended)" in its label, up to three
-alternatives, and the free-text answer for anything else. Without one, the same
-as a numbered list in plain chat.
+Ask the decision in plain chat: the options as a numbered list in the order they
+were explained, the recommended one marked where it is. Candidates shown in an
+image keep the image's order and its labels (page, file). A question dialog is
+only a shortcut for at most four short options that need nothing on screen to
+tell apart, each explained above it under a bold title matching its label (the
+voice rules give the details); most decisions are discussed in chat.
 
 Possible decisions: do it (as proposed or modified), defer, drop, needs
 investigation. Accept the user's reframing: if they reject your options, explain
@@ -85,8 +87,7 @@ next: first a one-line "done" message, then the bar, then the next item.
 
 - **In T3 Code:** render the bar with `html_render` (snippet and colours in
   [references/progress-bar.md](references/progress-bar.md)), and send the "done"
-  line before it so it appears above the bar. A question dialog then carries no
-  bar of its own.
+  line before it so it appears above the bar.
 - **Elsewhere:** a text bar at the start of the item, e.g. `▓▓▓░░░░░░░ 3/10`.
 
 ## 4. Log every decision immediately

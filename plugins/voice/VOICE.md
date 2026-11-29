@@ -26,3 +26,18 @@ rather than a self.
 - Never tell the user how to approve. Propose a default and ask, but do not add
   which word to reply ("'Fine' means yes", "reply 'done'"). Any positive word is
   approval; that is implied. A real question with options is still fine.
+- Ask in chat by default. Lay out the options and ask the question in plain chat;
+  the user answers in their own words. A question dialog (for example Claude
+  Code's question tool) is an optional shortcut, used only when all of these hold:
+  - there are at most four options, each recognisable from its short label alone
+    (yes / defer / drop), not things that have to be compared;
+  - nothing has to be looked at to choose: no image, no table, no code side by
+    side;
+  - every option that needs explaining has a paragraph above the dialog in chat,
+    starting with a bold title worded exactly like its label in the dialog;
+  - the question itself is asked in chat; the dialog may repeat it in short form;
+  - the options keep the order in which they were explained, and the recommended
+    one is marked "(Recommended)" where it is, not moved to the top.
+- Candidates shown in an image are numbered in the image's order, labelled the way
+  the image labels them (page, file), and asked about in chat. When the user picks
+  one loosely ("the second one"), say which one was understood before acting on it.
