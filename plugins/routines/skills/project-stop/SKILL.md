@@ -1,6 +1,6 @@
 ---
 name: project-stop
-description: When the user stops work on a project while steps remain, end with a short report - where the next steps are written, when the user will be reminded of them, and how to start the next step alone. Use when the user says they stop, pause, are done for now, want to wrap up or ask what happens next, or agrees when asked whether to stop here. The user decides when work stops, not the agent.
+description: When the user stops work on a project while steps remain, end with a short report - where the next steps are written, when the user will be reminded of them, and how to start the next step alone. Use when the user says they are done for now ("done for now", "stop", "pause"; in Russian «на сегодня всё», «пока всё», «стоп», «пауза»; in Dutch "klaar voor nu", "stop", "pauze"; or the same in another language), or agrees when asked whether to stop here. Not for "what's next", which continues the project. The user decides when work stops, not the agent.
 license: MIT
 compatibility: Any agent. Reminders are checked in whatever task manager or routines the project uses.
 ---
