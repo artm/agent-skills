@@ -13,6 +13,7 @@ plugin `voice` (below) holds no skills.
 | Skill | Use when | Requires |
 | --- | --- | --- |
 | [`one-by-one`](plugins/routines/skills/one-by-one/SKILL.md) | A big topic with many interrelated decisions: decide them with the user one at a time, log each one immediately, then plan. Say "serialise" or "one by one". | T3 Code for the rendered progress bar (a text bar elsewhere) |
+| [`xenos`](plugins/routines/skills/xenos/SKILL.md) | Started by the agent, sparingly (once per conversation): a few short questions in the manner of Plato's Stranger lead you to see a flaw in your own plan. Say "just tell me" to get the plain answer. | Nothing |
 
 ## Voice
 
