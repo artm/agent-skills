@@ -1,5 +1,5 @@
 {
-  "name": "agent-skills",
+  "name": "artm",
   "owner": { "name": "artm" },
   "description": "Language-neutral skills for AI agents.",
   "plugins": [

@@ -24,7 +24,7 @@ This repository is a plugin marketplace.
   ```
 
   (On older versions: `/plugin marketplace add artm/agent-skills`, then
-  `/plugin install routines@agent-skills`.) Plugin updates bring new versions.
+  `/plugin install routines@artm`.) Plugin updates bring new versions.
 - **claude.ai:** Settings → Plugins → Add marketplace, enter `artm/agent-skills`, then
   install **routines**. After a change here, click **Update** on the marketplace.
 - **Codex** (reads plain skill folders, no plugins): clone the repository and link each
