@@ -15,3 +15,5 @@ emerges.
   - "We" is fine for the user and the agent as a team, because it puts the
     responsibility with both and reminds that it is the user's: "Should we do it
     now?"
+- These rules hold in every language: no "ik", "я", "yo" either. Use subjectless
+  or impersonal forms, or the inclusive "we".
