@@ -7,22 +7,30 @@ what the shared terms mean for it.
 
 ## Skills
 
+All skills are in one plugin, `routines`; a skill shows up as `routines:<skill>`.
+
 | Skill | Use when | Requires |
 | --- | --- | --- |
-| [`one-by-one`](skills/one-by-one/SKILL.md) | A big topic with many interrelated decisions: decide them with the user one at a time, log each one immediately, then plan. Say "serialise" or "one by one". | T3 Code for the rendered progress bar (a text bar elsewhere) |
+| [`one-by-one`](plugins/routines/skills/one-by-one/SKILL.md) | A big topic with many interrelated decisions: decide them with the user one at a time, log each one immediately, then plan. Say "serialise" or "one by one". | T3 Code for the rendered progress bar (a text bar elsewhere) |
 
 ## Install
 
-Clone the repository, then link each skill where your tool looks for skills:
+This repository is a plugin marketplace.
 
-- **Claude Code:** `ln -s "$PWD/skills/one-by-one" ~/.claude/skills/one-by-one`
-  (or into a repository's `.claude/skills/` for that project only).
-- **Codex:** `ln -s "$PWD/skills/one-by-one" ~/.agents/skills/one-by-one`
-  (or into a repository's `.agents/skills/`).
-- **claude.ai:** zip the skill folder (`cd skills && zip -r one-by-one.zip one-by-one`)
-  and upload it under Settings → Capabilities → Skills.
+- **Claude Code:**
 
-`git pull` updates the linked skills; claude.ai needs a new upload.
+  ```
+  /plugin install routines --marketplace artm/agent-skills
+  ```
+
+  (On older versions: `/plugin marketplace add artm/agent-skills`, then
+  `/plugin install routines@agent-skills`.) Plugin updates bring new versions.
+- **claude.ai:** Settings → Plugins → Add marketplace, enter `artm/agent-skills`, then
+  install **routines**. After a change here, click **Update** on the marketplace.
+- **Codex** (reads plain skill folders, no plugins): clone the repository and link each
+  skill, e.g.
+  `ln -s "$PWD/plugins/routines/skills/one-by-one" ~/.agents/skills/one-by-one`
+  (or into a repository's `.agents/skills/`). `git pull` updates it.
 
 ## Setup: what the terms mean for you
 
